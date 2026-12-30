@@ -3,25 +3,30 @@
 <p align="center">Management system for a school foundation with several madrasahs and a boarding school. Indonesian UI, React, Tailwind and Supabase.</p>
 <p align="center"><a href="https://alfalaah-school-management.vercel.app">alfalaah-school-management.vercel.app</a></p>
 
-<p align="center"><img src="promo.gif" width="480" alt="SmartSchool demo"></p>
+<p align="center"><img src="promo.gif" width="480" alt="SmartSchool promo"></p>
+<p align="center"><a href="assets/promo.mp4">Promo video (20 s)</a> · <a href="assets/demo.mp4">App demo (20 s)</a></p>
 
 ## Features
 - Students, teachers, classes, subjects and weekly schedules
 - Accreditation tracking, facilities, laboratory and maintenance
 - Admissions, grades, achievements and alumni
 - Boarding school: rooms, permits, rules, visits and Quran memorisation
-- Fees, expenses, revenue, simulation and foundation-wide consolidation
+- University preparation: SNBP and SNBT tracks, mock test scores and 2027 admission dates
+- Graduation and carnival: hamlets, commissions and band slots
+- Expenses, revenue, simulation and foundation-wide consolidation
+- Small businesses that fund free boarding and schooling
+- Database usage: requests, success rate, egress, logs, edge functions, uptime and storage quota
 - Library catalogue and loans
 - Role-based access
 
-The screenshots use generated demo data, not real records.
+The app itself is in Indonesian. The screenshots are translated into English and use generated demo data, not real records.
 
 ## Screens
 | | |
 |---|---|
-| ![Dashboard](assets/previews/preview-1.png) | ![Accreditation](assets/previews/preview-2.png) |
-| ![Schedule](assets/previews/preview-3.png) | ![Consolidated finance](assets/previews/preview-4.png) |
-| ![Library](assets/previews/preview-5.png) | ![Boarding school](assets/previews/preview-6.png) |
+| ![Dashboard](assets/previews/preview-1.png) | ![Database usage](assets/previews/preview-2.png) |
+| ![University preparation](assets/previews/preview-3.png) | ![Small businesses](assets/previews/preview-4.png) |
+| ![Graduation and carnival](assets/previews/preview-5.png) | ![Class schedule](assets/previews/preview-6.png) |
 
 The source code is private.
 

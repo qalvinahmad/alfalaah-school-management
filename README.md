@@ -31,3 +31,12 @@ The app itself is in Indonesian. The screenshots are translated into English and
 The source code is private.
 
 ![Private repository](assets/source/private-repo.png)
+
+## Tech stack
+
+React · JavaScript · Vite · Supabase · Tailwind CSS · Recharts · Vercel
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
